@@ -474,7 +474,7 @@ var portfolioDataJs = portfolioDataJs || [];var PENCILOCALCACHE = {};
             }
         }
     ]
-}</script><script id="by-sent-msg">(function(){var m=location.search.match(/[?&]sent=(\d)/);if(!m)return;document.addEventListener('DOMContentLoaded',function(){var ok=m[1]==='1';document.querySelectorAll('form.wpcf7-form').forEach(function(f){var o=f.querySelector('.wpcf7-response-output');if(!o){o=document.createElement('div');o.className='wpcf7-response-output';f.appendChild(o);}f.classList.remove('init');f.classList.add(ok?'sent':'failed');f.setAttribute('data-status',ok?'sent':'failed');o.removeAttribute('aria-hidden');o.style.display='block';o.textContent=ok?'Thank you for your message. It has been sent.':'There was an error trying to send your message. Please try again later.';});var f=document.querySelector('form.wpcf7-form');if(f)f.scrollIntoView({block:'center'});});})();</script>
+}</script><script src="/by-forms.js" defer></script>
 </head>
 
 <body class="wp-singular page-template-default page page-id-74 wp-theme-soledad wp-child-theme-soledad-child elementor-default elementor-kit-2013 elementor-page elementor-page-74">
@@ -555,7 +555,7 @@ var portfolioDataJs = portfolioDataJs || [];var PENCILOCALCACHE = {};
 							<div class="elementor-shortcode">
 <div class="wpcf7 no-js" id="wpcf7-f2018-p74-o1" lang="en-US" dir="ltr" data-wpcf7-id="2018">
 <div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
-<form action="https://forms.bookyap.com/send.php" method="post" class="wpcf7-form init" aria-label="Contact form" data-status="init"><input type="hidden" name="_return" value="contact/"><div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off"></div>
+<form action="/api/contact" method="post" class="wpcf7-form init" aria-label="Contact form" data-status="init"><input type="hidden" name="_return" value="contact/"><input type="hidden" name="_back" value="/contact/"><div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off"></div>
 <fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="2018" /><input type="hidden" name="_wpcf7_version" value="6.1.7" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f2018-p74-o1" /><input type="hidden" name="_wpcf7_container_post" value="74" /><input type="hidden" name="_wpcf7_posted_data_hash" value="" />
 </fieldset>
 <p><label> Your Name (required)<br />
